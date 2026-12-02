@@ -34,6 +34,7 @@ Title | Author | Link | Priority
 - ? (channel is a dead link) | DraconiaMalfoid1 | https://www.youtube.com/@DraconiaMalfoid1 | Low
 - MALFOID 'Wait 'Til My Father Hears About This' MV (removed by uploader) | AI replacing me | https://youtu.be/MLw3IanniSg | Normal
 - Snowball (not on the GOASkey channel) | GOASkey | https://www.youtube.com/@GOASkey | Normal
+- Hogwarts Reset: The Draconia Malfoid Anomaly (webcomic, 6 episodes on WEBTOON Canvas; series page gone as of 2026-11-29, no Wayback Machine copy found as of 2026-12-01) | bikrant jeet sharma | https://www.webtoons.com/en/canvas/hogwarts-reset-the-draconia-malfoid-anomaly/list?title_no=1186576 | Normal
 
 ## Found
 
